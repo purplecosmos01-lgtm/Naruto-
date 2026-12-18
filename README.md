@@ -11,7 +11,7 @@
 
 [Features](#-features) · [How It Works](#-how-it-works) · [Built With](#%EF%B8%8F-built-with) · [Setup](#-setup) · [Customization](#%EF%B8%8F-customization) · [Credits](#-credits)
 
-<img src="assets/demo.gif" alt="naruto-rasengan demo" width="640"/>
+<img src="rasengan.mp4" alt="naruto-rasengan demo" width="640"/>
 
 </div>
 
